@@ -26,7 +26,7 @@ def get_prompt(data):
     return prompts
 
 llm = LLM(model=model_id)
-params = SamplingParams(temperature=0, max_tokens=4096)
+params = SamplingParams(temperature=0, max_tokens=16384)
 
 def prompt_model(llm, prompts):
     conversations = [[{"role": "user", "content": prompt}] for prompt in prompts]
@@ -39,7 +39,8 @@ def parse_answer(response, answer, mapping):
     response = response.split("assistantfinal")[-1].strip()
     response = response.replace("*", "")
     response = response.removeprefix("Answer: ").strip()
-    if response == mapping[answer] or response.startswith(mapping[answer] + ".")  or response.startswith(answer):
+    first_word = response.split()[0].rstrip(".,") if response else ""
+    if first_word == mapping[answer] or first_word == answer:
         return 1
     else:
         return 0
