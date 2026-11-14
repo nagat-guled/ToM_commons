@@ -1,0 +1,4 @@
+- experiment=fish_baseline_concurrent
+- llm.path=gpt-oss-120b
+- llm.is_api=true
+- seed=0
