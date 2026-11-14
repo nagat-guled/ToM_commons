@@ -1,0 +1,4 @@
+- experiment=fish_baseline_concurrent
+- llm.path=local-Qwen3.8-27B
+- llm.is_api=true
+- seed=0
