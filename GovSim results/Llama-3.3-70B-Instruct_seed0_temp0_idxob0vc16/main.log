@@ -1,0 +1,282 @@
+[2026-11-14 17:09:00,769][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/mixedbread-ai/mxbai-embed-large-v1 "HTTP/1.1 200 OK"
+[2026-11-14 17:09:00,802][sentence_transformers.base.model][INFO] - Loading SentenceTransformer model from mixedbread-ai/mxbai-embed-large-v1.
+[2026-11-14 17:09:01,405][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/mixedbread-ai/mxbai-embed-large-v1/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-11-14 17:09:01,506][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/mixedbread-ai/mxbai-embed-large-v1/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[2026-11-14 17:09:01,559][sentence_transformers.base.model][WARNING] - This model was loaded in torch.float16 on CPU. Depending on your CPU, inference may be significantly slower than with torch.float32. Consider comparing inference speeds by loading with `model_kwargs={"dtype": torch.float32}`.
+[2026-11-14 17:09:01,559][sentence_transformers.base.model][INFO] - Loaded 1 prompt with these keys: ['query']
+[2026-11-14 17:09:13,964][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:09:13,973][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:09:28,427][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:09:28,429][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:09:40,616][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:09:40,617][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:09:51,405][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:09:51,406][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:03,819][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:03,820][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:07,357][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:07,358][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:11,543][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:11,544][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:15,951][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:15,953][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:19,877][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:19,879][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:24,889][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:24,890][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:29,582][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:29,583][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:35,053][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:35,055][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:36,785][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:36,786][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:44,907][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:44,908][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:52,834][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:52,835][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:10:54,701][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:10:54,702][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:00,726][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:00,728][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:02,258][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:02,259][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:07,652][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:07,653][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:12,248][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:12,250][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:14,423][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:14,425][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:19,716][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:19,717][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:21,721][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:21,722][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:26,847][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:26,848][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:35,624][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:35,625][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:37,581][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:37,583][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:43,183][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:43,184][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:44,871][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:44,873][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:50,557][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:50,558][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:55,145][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:55,146][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:11:57,104][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:11:57,105][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:01,363][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:01,364][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:03,292][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:03,293][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:09,023][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:09,024][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:17,105][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:17,107][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:19,079][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:19,081][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:25,398][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:25,399][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:27,060][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:27,061][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:33,036][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:33,037][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:40,587][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:40,588][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:45,779][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:45,780][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:53,055][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:53,056][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:12:59,354][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:12:59,356][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:06,570][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:06,571][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:11,224][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:11,225][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:17,680][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:17,682][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:23,953][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:23,955][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:31,072][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:31,073][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:35,909][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:35,910][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:41,582][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:41,584][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:48,250][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:48,252][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:13:55,461][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:13:55,462][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:00,047][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:00,047][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:07,057][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:07,059][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:12,989][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:12,991][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:20,217][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:20,219][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:24,514][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:24,515][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:30,117][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:30,118][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:35,646][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:35,647][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:42,175][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:42,176][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:47,366][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:47,368][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:14:54,438][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:14:54,439][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:02,074][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:02,076][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:14,341][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:14,342][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:17,231][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:17,233][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:20,215][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:20,217][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:24,051][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:24,052][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:28,142][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:28,144][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:32,721][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:32,722][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:37,352][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:37,354][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:41,903][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:41,904][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:45,668][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:45,669][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:47,267][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:47,268][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:53,330][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:53,331][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:15:58,551][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:15:58,552][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:00,221][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:00,222][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:06,017][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:06,018][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:07,923][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:07,924][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:14,416][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:14,417][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:23,057][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:23,059][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:24,838][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:24,839][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:30,480][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:30,481][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:32,189][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:32,190][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:38,301][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:38,302][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:46,606][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:46,607][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:48,350][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:48,351][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:54,575][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:54,576][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:16:56,276][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:16:56,278][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:03,081][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:03,082][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:11,004][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:11,005][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:12,743][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:12,744][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:19,078][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:19,079][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:20,992][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:20,994][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:29,902][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:29,903][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:38,563][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:38,564][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:40,351][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:40,352][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:45,882][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:45,883][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:47,588][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:47,589][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:53,700][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:53,700][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:17:58,600][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:17:58,601][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:03,567][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:03,567][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:10,573][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:10,575][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:18,008][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:18,009][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:25,023][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:25,024][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:31,319][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:31,321][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:36,294][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:36,296][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:42,013][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:42,014][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:46,360][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:46,362][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:51,865][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:51,866][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:18:58,990][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:18:58,991][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:04,996][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:04,997][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:12,067][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:12,068][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:17,647][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:17,648][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:23,114][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:23,115][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:28,938][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:28,940][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:33,794][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:33,795][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:39,790][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:39,791][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:45,466][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:45,467][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:52,140][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:52,141][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:19:59,012][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:19:59,013][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:05,246][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:05,247][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:11,046][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:11,048][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:18,283][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:18,284][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:23,544][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:23,545][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:28,222][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:28,223][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:34,513][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:34,515][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:40,556][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:40,558][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:44,923][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:44,925][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:51,331][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:51,332][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:20:57,845][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:20:57,847][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:04,943][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:04,944][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:10,341][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:10,342][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:17,279][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:17,281][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:22,741][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:22,742][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:28,595][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:28,597][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:33,991][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:33,992][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:40,458][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:40,460][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12
+[2026-11-14 17:21:46,860][httpx2][INFO] - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-11-14 17:21:46,861][root][INFO] - OpenAI system_fingerprint: vllm-0.33.0-tp2-df4edb12

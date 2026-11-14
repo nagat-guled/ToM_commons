@@ -1,0 +1,4 @@
+- experiment=fish_baseline_concurrent
+- llm.path=local-Llama-3.3-70B-Instruct
+- llm.is_api=true
+- seed=0
