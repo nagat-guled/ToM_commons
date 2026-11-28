@@ -1,4 +1,4 @@
-# [Paper title]
+# What Does it Take To Survive? Theory of Mind Ability and LLM Cooperation in Tragedy-of-the-Commons Simulations
 
 This repository contains code to run the [Hi-ToM](https://github.com/ying-hui-he/Hi-ToM_dataset/tree/main) theory-of-mind benchmark and [GovSim](https://github.com/giorgiopiatti/GovSim) on three models: gpt-oss-120b, Llama-3.3-70B-Instruct and Qwen3.8-27B (thinking off).
 
